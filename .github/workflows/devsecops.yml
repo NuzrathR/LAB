@@ -31,8 +31,8 @@ jobs:
         run: >
           mvn -B verify sonar:sonar
           -Dsonar.host.url=https://sonarcloud.io
-          -Dsonar.organization=nuzrathr
-          -Dsonar.projectKey=NuzrathR_CLOUD-LAB-TEST
+          -Dsonar.organization=fathima-nuzrath
+          -Dsonar.projectKey=fathima-nuzrath
 
       - name: Build Container
         run: docker build --provenance=false -t ousl-student-api:${{ github.sha }} .
